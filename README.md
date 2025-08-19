@@ -16,6 +16,6 @@ Performance was evaluated using **BLEU, ROUGE, METEOR, and CIDEr** metrics.
 - **[BiomedGPT](https://github.com/taokz/BiomedGPT)** – *A generalist vision–language foundation model for diverse biomedical tasks (Nature Medicine, 2024)*  
 
 ## Collaboration
-This project was collaboratively developed by **Ozan Orhan** and **[Your Name]** for research purposes.  
+This project was collaboratively developed by **Ozan Orhan** and **İrfan Şenel** for research purposes.  
 
 *Strictly for academic use; not intended for clinical or commercial applications.*  
